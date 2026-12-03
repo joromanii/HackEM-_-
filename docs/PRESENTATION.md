@@ -1,6 +1,6 @@
 # Presentation outline (Issue #21)
 
-**Thursday 3 December 2026 · about 15 minutes.** Moved from Tuesday 1 December and lengthened from 10 minutes (both changes reported by joromanii on 2026-12-01). Each member presents one part and states the **one number** they explain (readiness checklist item 15). Presenters below are a proposal; each member confirms or swaps their part.
+**Thursday 3 December 2026 · about 15 minutes.** Moved from Tuesday 1 December and lengthened from 10 minutes (both changes reported by joromanii on 2026-12-01). The assigned split is **Aponce0003: slides 1–5; elijahmart42: slides 6–10; joromanii: slides 11–15**. Each presenter states the **one number** they explain (readiness checklist item 15). This replaces the earlier proposed split.
 
 ## 15-minute version (2026-12-01; extends the 10-minute plan approved by Aponce0003 in PR #28; the team can still adjust)
 
@@ -27,13 +27,13 @@
 | 15 | The verdict | 0.8648 vs 0.94 | `docs/REPORT.md` §7 | 0:45 | C |
 | | | | | **13:05** | |
 
-### Who says which numbers (proposed by joromanii on 2026-12-01; each member confirms or swaps in the dry run)
+### Assigned presenters and key numbers (updated 2026-12-03)
 
 | Part | Proposed presenter | Numbers to say out loud | Why this person |
 |---|---|---|---|
-| **A** (slides 1–5) | elijahmart42 | **0.94** (the claim) · **82,332** test rows · **11** features · **100** trees, **k = 5**, **C = 1** (Table 3) · **19** logged choices | found the paper (noted in Issue #1) |
-| **B** (slides 6–10) | joromanii | **0** test-only rows used for fitting (5,000-row check) · **0.8675** (RF alone) · **0.8648** vs 0.94 · **27.9%** vs 5.2% false alarms · **10,322** vs 1,635 · seeds **0.8647–0.8662** | built and ran the results |
-| **C** (slides 11–15) | Aponce0003 | **0.7533** (10-class) · **87.4%** · **20% → 41%** · live demo **0.8648** · **147.6 s** | listed on the demo fallback (#22) and presentation (#21) issues; recorded the offline video |
+| **A** (slides 1–5) | Aponce0003 | **0.94** (the claim) · **82,332** test rows · **11** features · **100** trees, **k = 5**, **C = 1** (Table 3) · **19** logged choices | assigned presenter for slides 1–5 |
+| **B** (slides 6–10) | elijahmart42 | **0** test-only rows used for fitting (5,000-row check) · **0.8675** (RF alone) · **0.8648** vs 0.94 · **27.9%** vs 5.2% false alarms · **10,322** vs 1,635 · seeds **0.8647–0.8662** | assigned presenter for slides 6–10 |
+| **C** (slides 11–15) | joromanii | **0.7533** (10-class) · **87.4%** · **20% → 41%** · live demo **0.8648** · **147.6 s** | assigned presenter for slides 11–15 |
 
 Each presenter's **one key number** (readiness item 15): A **0.94**, B **0.8648**, C **87.4%**.
 
